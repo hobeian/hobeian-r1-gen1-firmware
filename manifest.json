@@ -1,0 +1,14 @@
+{
+  "name": "R1 Gen1 Radar",
+  "version": "2026-12-15 11:59",
+  "builds": [
+    {
+      "chipFamily": "ESP32-C3",
+      "ota": {
+        "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-r1-gen1-firmware@main/firmware.bin",
+        "md5": "9312ce8b86046cdb4b8ca577217cfea1",
+        "summary": "Build 2026-12-15 11:59:21 +0800 | ESPHome 2026.6.5 | 1636000 bytes"
+      }
+    }
+  ]
+}
