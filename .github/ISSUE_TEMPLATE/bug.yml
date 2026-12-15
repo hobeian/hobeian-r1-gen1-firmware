@@ -1,0 +1,40 @@
+name: 报告问题
+description: 反馈固件或 Web 界面问题
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈，请尽量填写以下信息。
+  - type: input
+    id: firmware
+    attributes:
+      label: 固件版本
+      description: 在“系统信息”页面查看当前固件编译日期
+      placeholder: "例如 2026-12-15 11:59"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题类型
+      options:
+        - 硬件 / 雷达
+        - Wi-Fi / 网络
+        - Web 界面
+        - OTA / 在线升级
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题描述
+      description: 发生了什么？如何复现？
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 可选，截图、日志或复现条件
